@@ -739,6 +739,12 @@
       "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/RESOLUTION%20MEPC.222(64)%20Survey%20and%20Certification%20Guidelines.pdf",
       "size": 151191,
       "chunks": 30
+    },
+    {
+      "file": "MEPC_2030-24-Corr.1.pdf",
+      "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC%2030-24-Corr.1.pdf",
+      "size": 2488753,
+      "chunks": 10
     }
   ]
 }
