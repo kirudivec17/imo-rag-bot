@@ -745,6 +745,18 @@
       "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC%2030-24-Corr.1.pdf",
       "size": 2488753,
       "chunks": 10
+    },
+    {
+      "file": "MEPC.409_2884_29.pdf",
+      "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.409%2884%29.pdf",
+      "size": 860602,
+      "chunks": 53
+    },
+    {
+      "file": "First_20IMO_20GHG_20study.pdf",
+      "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/First%20IMO%20GHG%20study.pdf",
+      "size": 968553,
+      "chunks": 552
     }
   ]
 }
